@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Visão AL6: não só consuma a IA](guia/assets/banner.jpg)](https://inematds.github.io/visao-al6/guia/)
+[![Visão AL6: não só consuma a IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-visao-al6/guia/)
 
 ## O que é
 
 Você usa IA todo dia, mas as regras dela são de outra pessoa: a plataforma decide o que ela pode fazer, e o
 debate sobre alinhamento mostra que nem quem a constrói garante que consegue pará-la. Este projeto junta a
-**visão do Nei Maldaner (INEMA)** sobre isso e um **kit de terminal** para você abrir o motor da IA, montar uma
+**visão do Nei Maldaner (ARCKHÉ AI)** sobre isso e um **kit de terminal** para você abrir o motor da IA, montar uma
 solução sua com motor trocável e descobrir onde você (ou sua empresa, ou seu órgão público) está na escada
 **AL1 → AL6**. Tudo roda no seu computador com Python 3.10+, sem internet, sem login e sem chamar serviço externo.
 
@@ -17,7 +17,7 @@ solução sua com motor trocável e descobrir onde você (ou sua empresa, ou seu
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/visao-al6/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-visao-al6/guia/**
 
 ## Pedido para colar na sua IA
 
@@ -60,8 +60,8 @@ python3 repeticoes.py minha-transcricao.txt
 
 ## A escada
 
-AL1 a AL5 vêm do kit [Escada 2028](https://github.com/inematds/futuro2028). O AL6 é uma leitura do INEMA,
-detalhada no kit [Controle AL6](https://github.com/inematds/controle-al6): a IA propõe melhorar o próprio
+AL1 a AL5 vêm do kit [Escada 2028](https://github.com/linnoff88-dev/futuro2028). O AL6 é uma leitura do ARCKHÉ AI,
+detalhada no kit [Controle AL6](https://github.com/linnoff88-dev/controle-al6): a IA propõe melhorar o próprio
 trabalho, mas mudar as regras fica fora do alcance dela.
 
 ## O que este projeto não diz
@@ -86,7 +86,7 @@ trabalho, mas mudar as regras fica fora do alcance dela.
    `pronto-para-revisar.py`, revisor independente (PT) e uma conferência por idioma. Push → GitHub Pages (Actions).
 7. 🤖 **Portal e PRO**: skill `atualiza-portal` (`publica.sh`) → card em `communityProjects`, quadro de projetos,
    inemabuscas e catálogo PRO.
-8. 🤖 **Telegram**: skill `postar-telegram` → tópico no INEMA.IA CONCEITOS + MENU + bloco no INEMA.VIP 306.
+8. 🤖 **Telegram**: skill `postar-telegram` → tópico no ARCKHÉ AI.IA CONCEITOS + MENU + bloco no ARCKHÉ AI.VIP 306.
 9. ⚙️ **Vídeos**: `python3 ~/projetos/guia-videos/produzir.py um visao-al6` → bilhete na fila `guia-videos` do
    `continua`: explicativo 16:9 com o Nei falando a visão (avatar no estúdio HeyGen) + promocional 9:16, publicados no
    YouTube; `guia_videos.py vincular` e o timer `guia-videos` põem os vídeos no guia nos 3 idiomas.

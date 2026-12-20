@@ -15,14 +15,14 @@ Uso:
 """
 import sys
 
-# Escada AL1–AL5: kit futuro2028 (ESCADA.md). AL6: leitura INEMA do kit controle-al6.
+# Escada AL1–AL5: kit futuro2028 (ESCADA.md). AL6: leitura ARCKHÉ AI do kit controle-al6.
 ESCADA = {
     1: "AL1 Manual — você faz tudo à mão",
     2: "AL2 Assistido — a IA ao lado, você decide cada passo",
     3: "AL3 Autônomo com controle — a IA faz a tarefa inteira, você aprova antes de valer",
     4: "AL4 Verificação — a IA faz e entrega, você só confere",
     5: "AL5 Autônomo total — a IA opera e te chama nas exceções",
-    6: "AL6 (leitura INEMA) — a IA propõe melhorar o próprio trabalho; mudar as regras fica fora do alcance dela",
+    6: "AL6 (leitura ARCKHÉ AI) — a IA propõe melhorar o próprio trabalho; mudar as regras fica fora do alcance dela",
 }
 
 # (pergunta, lado, degrau) — "degrau" mede quanto a IA já faz; "dono" mede independência.

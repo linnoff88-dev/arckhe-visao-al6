@@ -1,6 +1,6 @@
 # A visão: quem só consome IA é controlado por ela
 
-> Visão do Nei Maldaner (INEMA), 20/12/2026. AL6 é uma leitura do INEMA, não um padrão oficial.
+> Visão do Nei Maldaner (ARCKHÉ AI), 20/12/2026. AL6 é uma leitura do ARCKHÉ AI, não um padrão oficial.
 > As frases de impacto abaixo resumem os argumentos de um vídeo de debate público sobre IA. Elas são
 > argumentos de quem fala nele, não fatos comprovados, e não dizem o que nenhuma empresa pretende.
 
@@ -67,7 +67,7 @@ Nos próximos anos, toda empresa e todo governo vão ter de responder a três pe
 2. Se o fornecedor mudar a regra, o preço ou sair do ar, o que continua funcionando?
 3. Quem muda as regras e as permissões da IA, e quem consegue pará-la?
 
-Quem domina o motor sabe responder, e consegue ajudar outros a se posicionar. É esse o trabalho da escada INEMA.
+Quem domina o motor sabe responder, e consegue ajudar outros a se posicionar. É esse o trabalho da escada ARCKHÉ AI.
 
 ## 5. A escada: do AL1 ao AL5, e o AL6 em 2027
 
@@ -78,7 +78,7 @@ Quem domina o motor sabe responder, e consegue ajudar outros a se posicionar. É
 | AL3 | Autônomo com controle: a IA faz, você aprova antes de valer | kit futuro2028 |
 | AL4 | Verificação: a IA faz e entrega, você confere | kit futuro2028 |
 | AL5 | Autônomo total: a IA opera e te chama nas exceções | kit futuro2028 |
-| **AL6** | A IA propõe melhorar o próprio trabalho; **mudar as regras fica fora do alcance dela** | leitura INEMA, kit controle-al6 |
+| **AL6** | A IA propõe melhorar o próprio trabalho; **mudar as regras fica fora do alcance dela** | leitura ARCKHÉ AI, kit controle-al6 |
 
 Subir de degrau sem entender o motor é delegar o controle. Subir entendendo o motor é aumentar o alcance e
 manter a decisão. Em 2027 o trabalho evolui para o AL6, e o AL6 só é seguro para quem tem as regras nas mãos.

@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-visao-al6/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Visão AL6 — la IA controla a quien solo la consume</title>
 <meta name="description" content="La IA que usas sigue reglas que puso otra persona. Entiende cómo funciona su motor, crea tu propia solución y descubre en qué nivel AL1–AL6 estás. Kit gratis en la terminal.">
 <meta property="og:title" content="Visão AL6: no te limites a consumir IA, entiende cómo funciona su motor">
-<meta property="og:description" content="Explora el motor de la IA, crea tu propia solución y descubre tu nivel AL1–AL6. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/visao-al6/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/visao-al6/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/visao-al6/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/visao-al6/guia/es/">
+<meta property="og:description" content="Explora el motor de la IA, crea tu propia solución y descubre tu nivel AL1–AL6. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-visao-al6/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-visao-al6/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-visao-al6/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-visao-al6/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -325,9 +326,7 @@
   <span class="marca">
     <a class="logo" href="#top">⚙️ Visão AL6</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">3 piezas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -368,9 +367,9 @@
 <li>tu solución con un motor que puedes cambiar: tú conservas la regla y los datos. Si el servicio externo falla, el motor local toma el relevo;</li>
 <li>tu posición: nueve preguntas te muestran cuánto control tienes sobre tu IA, en qué escalón de la escalera estás y hasta dónde puedes subir con seguridad, ya sea a título personal, como empresa o como entidad pública.</li>
 </ul>
-<p class="mut">También incluye la visión de Nei Maldaner (INEMA) y el recuento de las palabras que más se repiten en un debate público sobre el control de la IA.</p>
+<p class="mut">También incluye la visión de Nei Maldaner (ARCKHÉ AI) y el recuento de las palabras que más se repiten en un debate público sobre el control de la IA.</p>
 <h2 style="margin-top:44px">¿Qué es la escalera de AL1 a AL6?</h2>
-<p class="sub">AL significa nivel de automatización. En AL1 haces todo a mano. En AL2 la IA te ayuda y decides cada paso. En AL3 la IA hace la tarea y tú la apruebas. En AL4 solo revisas. En AL5 la IA trabaja por su cuenta y te avisa cuando hay una excepción. AL6 es la visión de INEMA para 2027. En ese nivel, la IA propone mejoras a su propio trabajo y las reglas siguen bajo control humano.</p>
+<p class="sub">AL significa nivel de automatización. En AL1 haces todo a mano. En AL2 la IA te ayuda y decides cada paso. En AL3 la IA hace la tarea y tú la apruebas. En AL4 solo revisas. En AL5 la IA trabaja por su cuenta y te avisa cuando hay una excepción. AL6 es la visión de ARCKHÉ AI para 2027. En ese nivel, la IA propone mejoras a su propio trabajo y las reglas siguen bajo control humano.</p>
 
 <p class="analogia"><b>Como en el día a día:</b> manejar un auto alquilado es genial hasta que la empresa de alquiler cambia el contrato. Si sabes abrir el capó, puedes cambiar una pieza, ir a otro taller y seguir manejando. Con este kit, abres el capó por primera vez.</p>
 </div></div></section>
@@ -422,7 +421,7 @@
 </article>
 <article class="passo">
 <header><span class="n">4</span><h3>Subes de nivel con control</h3></header>
-<div class="quem"><span class="tag">Tú</span><p>Con la solución en tus manos, puedes darle más autonomía a la IA y conservar el poder de cambiar las reglas. El kit <a href="https://inematds.github.io/controle-al6/guia/es/" target="_blank" rel="noopener">Controle AL6</a>, otro proyecto de INEMA, te muestra los cuatro mecanismos de control.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Con la solución en tus manos, puedes darle más autonomía a la IA y conservar el poder de cambiar las reglas. El kit <a href="https://linnoff88-dev.github.io/arckhe-visao-al6/guia/es/" target="_blank" rel="noopener">Controle AL6</a>, otro proyecto de ARCKHÉ AI, te muestra los cuatro mecanismos de control.</p></div>
 <p class="porque"><span>Por qué</span> Darle autonomía a la IA sin poner límites es dejar que decida por ti. Si entiendes cómo funciona el motor y controlas las reglas, en cada nivel puedes delegar más tareas y seguir tomando las decisiones.</p>
 </article>
 </div>
@@ -532,7 +531,7 @@
 <ul class="lista">
 <li><div><strong>El consumidor acepta las reglas de quien tiene el control.</strong><span>Puede usar el servicio mientras la plataforma se lo permita.</span></div></li>
 <li><div><strong>El constructor define sus propias reglas.</strong><span>Usa la plataforma cuando le conviene y cambia de motor cuando lo necesita.</span></div></li>
-<li><div><strong>Para eso sirve la escalera INEMA.</strong><span>Del AL1 al AL5 en los proyectos actuales, y el AL6 en 2027.</span></div></li>
+<li><div><strong>Para eso sirve la escalera ARCKHÉ AI.</strong><span>Del AL1 al AL5 en los proyectos actuales, y el AL6 en 2027.</span></div></li>
 </ul>
 </div>
 </div>
@@ -565,7 +564,7 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de instalar</p>
 <h2>Qué necesitas y qué no promete el kit</h2>
-<p class="sub"><strong>¿Solo quieres conocer la idea?</strong> Puedes leer la visión general y los argumentos en <a href="https://github.com/inematds/visao-al6/blob/main/VISAO.md" target="_blank" rel="noopener">VISAO.md</a> (en portugués) sin instalar nada.</p>
+<p class="sub"><strong>¿Solo quieres conocer la idea?</strong> Puedes leer la visión general y los argumentos en <a href="https://github.com/linnoff88-dev/arckhe-visao-al6/blob/main/VISAO.md" target="_blank" rel="noopener">VISAO.md</a> (en portugués) sin instalar nada.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Qué necesitas</h3>
@@ -602,13 +601,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/visao-al6 (el README, el archivo VISAO.md y la carpeta kit). Explícame en palabras sencillas por qué quien solo usa la IA depende de la plataforma, cuál es la diferencia entre alineación y control y qué son los niveles AL1 a AL6. No instales ni cambies nada hasta que te dé permiso. Cuando te diga que sí, descarga el repositorio completo en una carpeta mía, ejecuta las pruebas de la carpeta kit y muéstrame que todas pasaron. Luego (1) hazme las nueve preguntas de posicao.py, una por una, y dime en qué nivel estoy y hasta dónde puedo subir de forma segura. Repite el ejercicio pensando en mi empresa o en la institución donde trabajo. (2) Entrena motor.py con el texto de ejemplo, muéstrame qué cree que viene después de "controle" (la palabra en portugués), genera una frase y explícame cada parte (datos, pesos, elección). (3) Ejecuta troca_motor.py con los tres motores usando una solicitud de un cliente que yo escriba. Muéstrame qué pasa cuando falla el motor externo. No uses internet, ninguna API ni servicios externos.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-visao-al6 (el README, el archivo VISAO.md y la carpeta kit). Explícame en palabras sencillas por qué quien solo usa la IA depende de la plataforma, cuál es la diferencia entre alineación y control y qué son los niveles AL1 a AL6. No instales ni cambies nada hasta que te dé permiso. Cuando te diga que sí, descarga el repositorio completo en una carpeta mía, ejecuta las pruebas de la carpeta kit y muéstrame que todas pasaron. Luego (1) hazme las nueve preguntas de posicao.py, una por una, y dime en qué nivel estoy y hasta dónde puedo subir de forma segura. Repite el ejercicio pensando en mi empresa o en la institución donde trabajo. (2) Entrena motor.py con el texto de ejemplo, muéstrame qué cree que viene después de "controle" (la palabra en portugués), genera una frase y explícame cada parte (datos, pesos, elección). (3) Ejecuta troca_motor.py con los tres motores usando una solicitud de un cliente que yo escriba. Muéstrame qué pasa cuando falla el motor externo. No uses internet, ninguna API ni servicios externos.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres entender la idea sin instalar nada?</h3><p class="mut">Lee la visión, los mensajes clave y el recuento en <a href="https://github.com/inematds/visao-al6/blob/main/VISAO.md" target="_blank" rel="noopener">VISAO.md</a> (en portugués).</p></div>
-<div class="bloco"><h3>¿Dónde puedes descargarlo?</h3><p class="mut">No hay instalador. El kit incluye cuatro programas pequeños en Python. El repositorio está en <a href="https://github.com/inematds/visao-al6" target="_blank" rel="noopener">github.com/inematds/visao-al6</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/visao-al6/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/inematds/visao-al6/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
+<div class="bloco"><h3>¿Solo quieres entender la idea sin instalar nada?</h3><p class="mut">Lee la visión, los mensajes clave y el recuento en <a href="https://github.com/linnoff88-dev/arckhe-visao-al6/blob/main/VISAO.md" target="_blank" rel="noopener">VISAO.md</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde puedes descargarlo?</h3><p class="mut">No hay instalador. El kit incluye cuatro programas pequeños en Python. El repositorio está en <a href="https://github.com/linnoff88-dev/arckhe-visao-al6" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-visao-al6</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/linnoff88-dev/arckhe-visao-al6/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta la <a href="https://github.com/linnoff88-dev/arckhe-visao-al6/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -643,7 +642,7 @@
 <details><summary>¿Necesito programar?</summary><p>No. Pegas la instrucción en tu IA. Con tu permiso, ejecuta los programas y te explica cada resultado.</p></details>
 <details><summary>¿Cuesta algo?</summary><p>El kit es gratis y abierto. No usa servicios de pago. Si lo ejecutas con Claude Code o Codex, el uso está cubierto por tu suscripción.</p></details>
 <details><summary>¿Esto va en contra de las plataformas de IA?</summary><p>No. Se trata de evitar depender solo de ellas. Usa la plataforma cuando te convenga y conserva el control de la regla, los datos y un motor de respaldo.</p></details>
-<details><summary>¿Qué es el AL6?</summary><p>Es una forma en que INEMA describe el nivel en el que la IA funciona por su cuenta y propone mejoras a su propio trabajo. El AL6 no es un estándar oficial. Las reglas, los permisos y los límites quedan fuera del alcance de la IA. El kit <a href="https://inematds.github.io/controle-al6/guia/es/" target="_blank" rel="noopener">Controle AL6</a> muestra cómo se aplican esas restricciones.</p></details>
+<details><summary>¿Qué es el AL6?</summary><p>Es una forma en que ARCKHÉ AI describe el nivel en el que la IA funciona por su cuenta y propone mejoras a su propio trabajo. El AL6 no es un estándar oficial. Las reglas, los permisos y los límites quedan fuera del alcance de la IA. El kit <a href="https://linnoff88-dev.github.io/arckhe-visao-al6/guia/es/" target="_blank" rel="noopener">Controle AL6</a> muestra cómo se aplican esas restricciones.</p></details>
 <details><summary>¿Sirve para empresas y gobiernos?</summary><p>Sí. La pieza 3 incluye perfiles para personas, empresas y gobiernos. Según el perfil, la pregunta cambia de «tu trabajo» a «la operación de la empresa» o «el servicio público y los datos del ciudadano».</p></details>
 <details><summary>¿El motor del kit es una IA de verdad?</summary><p>Es un modelo de lenguaje de verdad, en miniatura. Aprende con un texto de ocho oraciones. Sirve para ver cómo funcionan las piezas. No está diseñado para conversar.</p></details>
 </div>
@@ -653,18 +652,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>¿Cuánto control tienes sobre la IA que usas hoy?</h2>
-<p>La Visão AL6 y el kit son gratis en inema.club, directamente en internet.</p>
+<p>La Visão AL6 y el kit son gratis en arckhe, directamente en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/visao-al6/blob/main/VISAO.md" target="_blank" rel="noopener">La visión y las frases clave</a><a href="https://github.com/inematds/visao-al6/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/visao-al6" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-visao-al6/blob/main/VISAO.md" target="_blank" rel="noopener">La visión y las frases clave</a><a href="https://github.com/linnoff88-dev/arckhe-visao-al6/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/linnoff88-dev/arckhe-visao-al6" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Visão AL6 · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/visao-al6" target="_blank" rel="noopener">GitHub</a>
+    <span>Visão AL6 · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-visao-al6" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Visão AL6: Don’t just consume AI](guia/assets/banner-en.jpg)](https://inematds.github.io/visao-al6/guia/en/)
+[![Visão AL6: Don’t just consume AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-visao-al6/guia/en/)
 
 ## What it is
 
 You use AI every day, but someone else sets its rules. The platform decides what it can do, and the
 alignment debate shows that even the people building it can’t guarantee they can stop it. This project combines
-**Nei Maldaner’s (INEMA) perspective** on the issue with a **command-line kit** that lets you look inside an AI engine,
+**Nei Maldaner’s (ARCKHÉ AI) perspective** on the issue with a **command-line kit** that lets you look inside an AI engine,
 build your own solution with a swappable engine, and find out where you (or your company or government agency) stand
 on the **AL1 → AL6** ladder. Everything runs on your computer with Python 3.10+, with no internet connection, login, or calls to external services.
 
@@ -17,7 +17,7 @@ on the **AL1 → AL6** ladder. Everything runs on your computer with Python 3.10
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions) at **https://inematds.github.io/visao-al6/guia/en/**
+Full guide (landing page and step-by-step instructions) at **https://linnoff88-dev.github.io/arckhe-visao-al6/guia/en/**
 
 ## Prompt to paste into your AI
 
@@ -60,8 +60,8 @@ python3 repeticoes.py minha-transcricao.txt
 
 ## The ladder
 
-AL1 through AL5 come from the [Escada 2028](https://github.com/inematds/futuro2028) kit. AL6 is INEMA’s interpretation,
-explained in the [Controle AL6](https://github.com/inematds/controle-al6) kit. The AI can suggest improvements to its own
+AL1 through AL5 come from the [Escada 2028](https://github.com/linnoff88-dev/futuro2028) kit. AL6 is ARCKHÉ AI’s interpretation,
+explained in the [Controle AL6](https://github.com/linnoff88-dev/controle-al6) kit. The AI can suggest improvements to its own
 work. Only people can change the rules.
 
 ## What this project doesn’t claim
@@ -86,7 +86,7 @@ work. Only people can change the rules.
    `pronto-para-revisar.py` gate, an independent review in Portuguese (PT), and one check per language. Push → GitHub Pages (Actions).
 7. 🤖 **Portal and PRO**: `atualiza-portal` skill (`publica.sh`) → card in `communityProjects`, project board,
    inemabuscas, and PRO catalog.
-8. 🤖 **Telegram**: `postar-telegram` skill → topic in INEMA.IA CONCEITOS + MENU + block in INEMA.VIP 306.
+8. 🤖 **Telegram**: `postar-telegram` skill → topic in ARCKHÉ AI.IA CONCEITOS + MENU + block in ARCKHÉ AI.VIP 306.
 9. ⚙️ **Videos**: `python3 ~/projetos/guia-videos/produzir.py um visao-al6` → job in the `guia-videos` queue in
    `continua`: a 16:9 explainer with Nei presenting the vision (avatar in HeyGen Studio) + a 9:16 promo, both published on
    YouTube. `guia_videos.py vincular` and the `guia-videos` timer add the videos to the guide in all three languages.
