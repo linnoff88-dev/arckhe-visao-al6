@@ -60,8 +60,8 @@ python3 repeticoes.py minha-transcricao.txt
 
 ## A escada
 
-AL1 a AL5 vêm do kit [Escada 2028](https://github.com/linnoff88-dev/futuro2028). O AL6 é uma leitura do ARCKHÉ AI,
-detalhada no kit [Controle AL6](https://github.com/linnoff88-dev/controle-al6): a IA propõe melhorar o próprio
+AL1 a AL5 vêm do kit [Escada 2028](https://github.com/linnoff88-dev/arckhe-futuro2028). O AL6 é uma leitura do ARCKHÉ AI,
+detalhada no kit [Controle AL6](https://github.com/linnoff88-dev/arckhe-controle-al6): a IA propõe melhorar o próprio
 trabalho, mas mudar as regras fica fora do alcance dela.
 
 ## O que este projeto não diz
